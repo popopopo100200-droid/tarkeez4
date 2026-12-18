@@ -18,7 +18,7 @@ jobs:
       - name: Unzip project
         run: |
           mkdir work
-          unzip -q -o Tarkeez-1.0.zip -d work
+          unzip -q -o "$(ls *.zip | head -n 1)" -d work
 
       - name: Accept Android licenses
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
